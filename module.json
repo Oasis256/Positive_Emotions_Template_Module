@@ -1,0 +1,10 @@
+{
+    "name": "TemplateModule",
+    "version": "1.0.0",
+    "description": "TemplateModule module",
+    "author": "Your Name",
+    "type": "plugin",
+    "class": "Modules\\Plugins\\TemplateModule\\TemplateModule",
+    "dependencies": [],
+    "permissions": []
+}
